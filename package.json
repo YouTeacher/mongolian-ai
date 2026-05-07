@@ -1,0 +1,14 @@
+{
+  "name": "mongolian-ai",
+  "version": "1.0.3",
+  "description": "Chinese, Traditional Mongolian, and Cyrillic Mongolian translation skill for OpenClaw",
+  "homepage": "https://mongol.open-idea.net",
+  "keywords": [
+    "openclaw-skill",
+    "mongolian",
+    "translation",
+    "mongolian-language"
+  ],
+  "author": "Open Idea",
+  "license": "MIT"
+}
